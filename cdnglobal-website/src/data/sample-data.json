@@ -1,0 +1,244 @@
+{
+  "services": [
+    {
+      "id": "tenant-representation",
+      "title": "Tenant Representation",
+      "description": "Strategic leasing solutions that optimize your real estate portfolio and reduce costs.",
+      "icon": "office-building",
+      "features": [
+        "Market analysis and site selection",
+        "Lease negotiation and structuring",
+        "Due diligence and space planning",
+        "Ongoing portfolio management"
+      ]
+    },
+    {
+      "id": "landlord-representation",
+      "title": "Landlord Representation",
+      "description": "Maximize your property value with expert leasing and marketing strategies.",
+      "icon": "buildings",
+      "features": [
+        "Property marketing and positioning",
+        "Tenant screening and qualification",
+        "Lease structuring and negotiation",
+        "Asset value optimization"
+      ]
+    },
+    {
+      "id": "investment-sales",
+      "title": "Investment Sales & Capital Markets",
+      "description": "Navigate complex transactions with confidence through our capital markets expertise.",
+      "icon": "chart-line-up",
+      "features": [
+        "Investment property sales",
+        "Market valuation and analysis",
+        "Capital sourcing and financing",
+        "Portfolio optimization strategies"
+      ]
+    },
+    {
+      "id": "facilities-management",
+      "title": "Facilities & Project Management",
+      "description": "Comprehensive facility solutions to optimize operations and reduce overhead costs.",
+      "icon": "gear",
+      "features": [
+        "Facility operations management",
+        "Project planning and execution",
+        "Vendor management and procurement",
+        "Space utilization optimization"
+      ]
+    },
+    {
+      "id": "legal-consulting",
+      "title": "Legal & Consulting Services",
+      "description": "Expert guidance on complex real estate legal matters and strategic consulting.",
+      "icon": "scales",
+      "features": [
+        "Real estate legal advisory",
+        "Due diligence and compliance",
+        "Contract review and negotiation",
+        "Strategic market consulting"
+      ]
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": "john-smith",
+      "name": "John Smith",
+      "title": "Managing Director",
+      "bio": "Over 20 years of experience in commercial real estate with a focus on strategic advisory services.",
+      "image": "/images/team/john-smith.jpg",
+      "email": "john.smith@cdnglobal.com",
+      "phone": "+1 (416) 555-0101"
+    },
+    {
+      "id": "sarah-johnson",
+      "name": "Sarah Johnson",
+      "title": "Senior Vice President, Investment Sales",
+      "bio": "Specialized in investment transactions with over $2B in completed sales across Canada.",
+      "image": "/images/team/sarah-johnson.jpg",
+      "email": "sarah.johnson@cdnglobal.com",
+      "phone": "+1 (416) 555-0102"
+    },
+    {
+      "id": "michael-chen",
+      "name": "Michael Chen",
+      "title": "Director, Tenant Services",
+      "bio": "Expert in tenant representation with extensive experience in corporate real estate strategy.",
+      "image": "/images/team/michael-chen.jpg",
+      "email": "michael.chen@cdnglobal.com",
+      "phone": "+1 (416) 555-0103"
+    },
+    {
+      "id": "lisa-martinez",
+      "name": "Lisa Martinez",
+      "title": "Vice President, Research & Analytics",
+      "bio": "Leading market research initiatives with deep expertise in Canadian commercial real estate trends.",
+      "image": "/images/team/lisa-martinez.jpg",
+      "email": "lisa.martinez@cdnglobal.com",
+      "phone": "+1 (416) 555-0104"
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "downtown-office-complex",
+      "title": "Downtown Toronto Office Complex",
+      "description": "Successfully negotiated a 150,000 sq ft lease for a Fortune 500 company, achieving 15% below market rates.",
+      "image": "/images/case-studies/downtown-office.jpg",
+      "metrics": {
+        "sqft": 150000,
+        "savings": 2500000,
+        "timeline": "6 months"
+      },
+      "category": "Tenant Representation"
+    },
+    {
+      "id": "industrial-portfolio",
+      "title": "Industrial Portfolio Sale",
+      "description": "Facilitated the $85M sale of a 12-property industrial portfolio across the GTA.",
+      "image": "/images/case-studies/industrial-portfolio.jpg",
+      "metrics": {
+        "value": 85000000,
+        "properties": 12,
+        "timeline": "4 months"
+      },
+      "category": "Investment Sales"
+    },
+    {
+      "id": "retail-redevelopment",
+      "title": "Retail Center Redevelopment",
+      "description": "Managed the complete redevelopment of a 200,000 sq ft retail center, increasing NOI by 35%.",
+      "image": "/images/case-studies/retail-center.jpg",
+      "metrics": {
+        "sqft": 200000,
+        "noiIncrease": 35,
+        "timeline": "18 months"
+      },
+      "category": "Project Management"
+    }
+  ],
+  "insights": [
+    {
+      "id": "q4-2024-market-report",
+      "title": "Q4 2024 Commercial Real Estate Market Report",
+      "excerpt": "Comprehensive analysis of market trends, vacancy rates, and investment opportunities across major Canadian markets.",
+      "image": "/images/insights/q4-market-report.jpg",
+      "category": "Market Report",
+      "publishedDate": "2024-12-15",
+      "readTime": "8 min read"
+    },
+    {
+      "id": "office-space-trends",
+      "title": "The Future of Office Space in a Hybrid World",
+      "excerpt": "How companies are adapting their real estate strategies to accommodate flexible work arrangements.",
+      "image": "/images/insights/office-trends.jpg",
+      "category": "Insights",
+      "publishedDate": "2024-11-28",
+      "readTime": "6 min read"
+    },
+    {
+      "id": "sustainability-commercial-real-estate",
+      "title": "Sustainability in Commercial Real Estate: ROI and ESG Considerations",
+      "excerpt": "Exploring the financial and environmental benefits of sustainable building practices and certifications.",
+      "image": "/images/insights/sustainability.jpg",
+      "category": "Analysis",
+      "publishedDate": "2024-11-15",
+      "readTime": "10 min read"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "global-tech-corp",
+      "quote": "CDNGLOBAL's expertise saved us millions on our headquarters lease. Their market knowledge and negotiation skills are unparalleled.",
+      "author": "David Thompson",
+      "title": "Chief Financial Officer",
+      "company": "Global Tech Corp"
+    },
+    {
+      "id": "premier-investments",
+      "quote": "The team's deep understanding of the Canadian market helped us identify and acquire prime investment properties that exceeded our ROI targets.",
+      "author": "Amanda Rodriguez",
+      "title": "Portfolio Manager",
+      "company": "Premier Investments"
+    },
+    {
+      "id": "maple-retail",
+      "quote": "From site selection to lease negotiation, CDNGLOBAL provided exceptional service that accelerated our expansion across Ontario.",
+      "author": "Robert Kim",
+      "title": "VP Real Estate",
+      "company": "Maple Retail Group"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What markets does CDNGLOBAL serve?",
+      "answer": "We provide comprehensive commercial real estate services across all major Canadian markets, with particular expertise in Toronto, Vancouver, Calgary, and Montreal. Our network extends internationally through strategic partnerships."
+    },
+    {
+      "question": "How do you structure your fees?",
+      "answer": "Our fee structure varies by service type and transaction size. For tenant representation, we typically work on a success fee basis. For investment sales, we charge a competitive commission. We're happy to discuss a customized fee structure that aligns with your specific needs."
+    },
+    {
+      "question": "What types of properties do you handle?",
+      "answer": "We work with all commercial property types including office, industrial, retail, multi-family, and specialty properties. Our team has experience across all sectors and property sizes, from single-tenant buildings to large portfolio transactions."
+    },
+    {
+      "question": "How long does a typical transaction take?",
+      "answer": "Transaction timelines vary significantly based on complexity, property type, and market conditions. Tenant representation can range from 3-12 months, while investment sales typically take 4-8 months. We work efficiently to meet your timeline requirements."
+    },
+    {
+      "question": "Do you provide market research and analytics?",
+      "answer": "Yes, our research team provides comprehensive market analysis, including vacancy rates, rental trends, comparable sales data, and market forecasts. This research forms the foundation of our strategic recommendations for clients."
+    },
+    {
+      "question": "What is your approach to ESG and sustainability?",
+      "answer": "We actively help clients incorporate ESG principles into their real estate strategies. This includes identifying sustainable building options, LEED certification guidance, and analyzing the ROI of green building features and energy-efficient improvements."
+    }
+  ],
+  "offices": [
+    {
+      "id": "toronto",
+      "city": "Toronto",
+      "address": "200 Bay Street, Suite 2400\nToronto, ON M5J 2J2",
+      "phone": "+1 (416) 555-0100",
+      "email": "toronto@cdnglobal.com",
+      "coordinates": { "lat": 43.6426, "lng": -79.3871 }
+    },
+    {
+      "id": "vancouver",
+      "city": "Vancouver",
+      "address": "1055 West Georgia Street, Suite 1500\nVancouver, BC V6E 3P3",
+      "phone": "+1 (604) 555-0100",
+      "email": "vancouver@cdnglobal.com",
+      "coordinates": { "lat": 49.2827, "lng": -123.1207 }
+    },
+    {
+      "id": "calgary",
+      "city": "Calgary",
+      "address": "525 8th Avenue SW, Suite 3200\nCalgary, AB T2P 1G1",
+      "phone": "+1 (403) 555-0100",
+      "email": "calgary@cdnglobal.com",
+      "coordinates": { "lat": 51.0447, "lng": -114.0719 }
+    }
+  ]
+}
